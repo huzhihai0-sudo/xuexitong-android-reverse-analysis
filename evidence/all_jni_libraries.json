@@ -1,0 +1,351 @@
+{
+  "evidence_id": "ev_1db362ca89bb9f8e2d45bfe5f355bb18cc0dd5b304a782b286d38d17700a778a",
+  "total_count": 138,
+  "libraries": [
+    {
+      "library_id": "jni_library_2452c7518c04f1f58413ec96bc46d9181f7644dbc1f611949e15234a05c9cca0",
+      "path": "lib/arm64-v8a/libAudioCodecer.so",
+      "size": 20736,
+      "sha256": "18d4f564f5649a0ba5249881742624f467da28b1960fd8d2695aeb60c433026a",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_77dc887e72e3d7a8c1cb02481859b4dfff4f61763dc41a4c83c4b8ab65ec9cd3",
+      "path": "lib/arm64-v8a/libBaiduMapSDK_base_v7_6_1.so",
+      "size": 506360,
+      "sha256": "db9e5524afc919cabcd8956cd83fca1efd102b61461efb0e5dac7a4a5190ca16",
+      "jni_on_load": false,
+      "export_count": 25,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_fcf552c17a339b5fe5867d1ccd843faaed70b805e50c9c734fbef0a32b2d0144",
+      "path": "lib/arm64-v8a/libBaiduMapSDK_map_v7_6_1.so",
+      "size": 9658904,
+      "sha256": "2795d4d21343cbbad93b5889642056aa42aaa00fa8e6a8ec9e0c8a8c49ef5fac",
+      "jni_on_load": true,
+      "export_count": 12,
+      "table_count": 2,
+      "table_entry_count": 616,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_da21331a2af5ce0dc9f1bd9cf8d4effb7b3627a4ab1e7a0b7a18bcdbeec69f20",
+      "path": "lib/arm64-v8a/libBaiduSpeechSDK.so",
+      "size": 1175808,
+      "sha256": "37e65c38521011627db2f8c43797cd20a40442468b4f26ce0edf2e6c9766e99d",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_91a8d500b931ecd09ee77873a2b003f7b710e09da5b58ef94d77f3d301436948",
+      "path": "lib/arm64-v8a/libCameraYuvUtil.so",
+      "size": 255904,
+      "sha256": "d876e2e0799db894e43629f230df9aa9920669a67dba13d90ba47420bb8459b3",
+      "export_count": 5,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_07a557aa97d2e23cdd5a6ef54585780f9e95d8c39cc4f88401df23f3b7077e19",
+      "path": "lib/arm64-v8a/libCoordination.so",
+      "size": 376704,
+      "sha256": "53abaf45fd96aef3e70ee2e29aec079f6cc1ac97771d9e9750fd78124b4583c9",
+      "export_count": 9,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_aba97719016352b94097eb2d6ff5eae43d670161b6bab5a21758e5e4f490f396",
+      "path": "lib/arm64-v8a/libCrwDLiveDetect.so",
+      "size": 1810656,
+      "sha256": "df8bc22f44f72a94b00e3c10f290fbd0c1754c33a6b2acc2bcaee7d8f09f7767",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_d9e44067fceb9964570694436e1de5bcc5c2d7cb0e8455d4022a966519144010",
+      "path": "lib/arm64-v8a/libCrwFastFaceDetect.so",
+      "size": 1753312,
+      "sha256": "ae5a1dad2219ff7c6d6afa481f36d15aa4d970928071bd380248a5d157c3ae5c",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_1ee1798681593b895d38f16873b324bf9783376410fd53d2a84642a09ec9cafb",
+      "path": "lib/arm64-v8a/libCrwLiveDetect.so",
+      "size": 1708256,
+      "sha256": "8a3c7f4b3c0378fc761920110caf97fc2c0abe09f9762b0b485c70a11b2fd9e9",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_d172cb5580b7e757b9903fc943c09c1ab35a3e0c4b4fa5380a9745463152bf74",
+      "path": "lib/arm64-v8a/libCrwSpoof_dazzl.so",
+      "size": 2019552,
+      "sha256": "0ea6fb4a9965315519a8085aa18a1df98f193b23ba298a04b4f4da7123fe759d",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_bc3d7ba66b18615305534c13f299341af6326f478c61628c0403b7c8384c2fe9",
+      "path": "lib/arm64-v8a/libCtaApiLib.so",
+      "size": 504032,
+      "sha256": "f105a85edde9fda66bb552208d162a8085b4b196a763458d126909dc3166c469",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_e7509f7c7a345990e336b46bdc167985018bb6b2f82d94daf1812c6bc891b221",
+      "path": "lib/arm64-v8a/libDWIMECore.so",
+      "size": 2158832,
+      "sha256": "7848bfd5134846b3715b37d0ec960e521666eec0fc2a12c5d16ecf7c7831ac61",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_78dd2ffa99c188271c0dea6bacdac75f2a58f85fa8a77937a904fc24c53bf452",
+      "path": "lib/arm64-v8a/libDWUtils.so",
+      "size": 1442000,
+      "sha256": "868ec720e364af1cef016e37c2f42d62e331693894a790202cadf62e109be040",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_b29c1fe7b28baab51cbac48dd2eb6ab42835766115212cf53b029cb170783b1c",
+      "path": "lib/arm64-v8a/libDenoise_export.so",
+      "size": 24768,
+      "sha256": "17e9e326215f9869fbb9ce3549d1a3cdd95fd6808452d0855038f9b437997c86",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_72e1af85a6a12f20a7ff0b40cca8d31144427241f7ffd0eb16322fda2a245f92",
+      "path": "lib/arm64-v8a/libEasyRTSPClient.so",
+      "size": 1093856,
+      "sha256": "30e412b506861e413aa4ef069b861b828148ca9f330208e079ca03f45410c2aa",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_ce988cf8080f69bc215299868f4b790953bd8878678dec9a992ad55969ec94d2",
+      "path": "lib/arm64-v8a/libEpubReader9.so",
+      "size": 3395808,
+      "sha256": "28795252cb1d1749d813a050ac48b6b26041768b7f55dc495bdc0d678ca60f57",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_22e8f91e399950db88228ae9c256c72da7154c338c530e8b056a9210346bd8a9",
+      "path": "lib/arm64-v8a/libFaceDetectJni.so",
+      "size": 69872,
+      "sha256": "f8b9ed545a7b72e100c0be59740b3f191318adcfe90e4fc28f90a70943ef5e27",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_547b669b0eb1362035f0c5ffd2ae8aff177a8975e1c36db00f95ce705910aea4",
+      "path": "lib/arm64-v8a/libFastDetect.so",
+      "size": 45280,
+      "sha256": "dca7850d27f852daf0b2f5aaaff0a46c0bf0a8b786dde47711357089d63f9a10",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_b11cea212da034d22648058c175c69cfc4b6b53799d4e732f03dcdb4f3bdb0fe",
+      "path": "lib/arm64-v8a/libLiveDazzleJni.so",
+      "size": 41200,
+      "sha256": "7eb58ee365d92d09bc039ec576e8f05156c7247c17feac030c058807482ae723",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_9ab080d9bd3371dd03734de1bf0a0563199fe6cc3ceaef5dbac0a94a5be6ba23",
+      "path": "lib/arm64-v8a/libLiveRgbMsJni.so",
+      "size": 41200,
+      "sha256": "304d62efd1c76d4d125d901831486243895c63c5c960fe5ce6b3e301d08448e0",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_ac5742eec51d9cb4c793a27455bee6576283489791b2cbd925181f1b02d005fe",
+      "path": "lib/arm64-v8a/libUnityDriver.so",
+      "size": 219264,
+      "sha256": "9a6805fe3898413f17df2c9f49fd6f0bb38d909834ba93f2e989c8e79bb40104",
+      "export_count": 0,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_929e09f8727c1637c33b51628a5c44759e39f7603ba07cec95f4819113b84ba1",
+      "path": "lib/arm64-v8a/libVideoCodecer.so",
+      "size": 45344,
+      "sha256": "aa0eb2b8901923dbdeb01b0e7164fc1a9967359d06777f24e959224508ae4c6c",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_fac329d871ff1538130a9472b9d9ba668f2c6dda39980852e31e2826e56dd163",
+      "path": "lib/arm64-v8a/libVuforiaEngine.so",
+      "size": 34560800,
+      "sha256": "974a3c8018beeac3da0505a73d321dddc3f154a33cb06fe924912675c39ef274",
+      "export_count": 0,
+      "table_count": 64,
+      "table_entry_count": 129,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_f39018c8edfdec4c44830915f17d207d748cc5c87b8b953087582341ace89a53",
+      "path": "lib/arm64-v8a/libVuforiaUnityPlayer.so",
+      "size": 12480,
+      "sha256": "e9900dc3ea5f2724a91ad6584e1ac0a9b8e91e2b831dc459de8ffbf30e4edc87",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_f62fc70d52f0dd1bc6f22f5083a70fa683f43f628b94ed7b2385ec4406877758",
+      "path": "lib/arm64-v8a/libagora-crypto.so",
+      "size": 1646736,
+      "sha256": "79d9d8a129570b35722a1f1ac6bf9c2e8a4b68719995fdfa166990f99e650c31",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_f52d61dcf3b5804ea0159db920e3ff98407e2a36f429da0be1cd2bc817f02a2d",
+      "path": "lib/arm64-v8a/libagora-fdkaac.so",
+      "size": 694584,
+      "sha256": "d8457735ead8c6d4a1c52fa34779e0c0ca510b2f279d06aa4bfab7e166694fda",
+      "export_count": 0,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_71f3cef085ca1fa41aed04943626ffafe8b51b3760d389c9e67b8ed5635da914",
+      "path": "lib/arm64-v8a/libagora-ffmpeg.so",
+      "size": 6190840,
+      "sha256": "b07a3498bcf164fcd379653fa1ebf3114478641322932429973db982aae8841a",
+      "export_count": 0,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_6a34dba91063f06607638402b22f4a1b8657bf7aa7221797e49eff47023238f8",
+      "path": "lib/arm64-v8a/libagora-rtc-sdk.so",
+      "size": 24811792,
+      "sha256": "36839c1b96a761b41a0247dc98a36711ac26c8ba301be5e2b94cbc67586bb342",
+      "status": "parse_failed",
+      "error": "truncated_in_output"
+    },
+    {
+      "library_id": "jni_library_c970aa7db9d2001b2cf18053002409ecaecbf3dcd4dd6fe24ae5e9ae0318237e",
+      "path": "lib/arm64-v8a/libsecuritylib.so",
+      "size": 1101856,
+      "sha256": "613326dcf869b975e9294b7943e2ce30aa24a1b776f5fc00b1f8edf7870347ff",
+      "export_count": 5,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_1119c56bb275a26eba0affe83f663afe2f6460bae9cafd7c4032915e0df6f632",
+      "path": "lib/arm64-v8a/libsenseid_ids.so",
+      "size": 2130520,
+      "sha256": "6064bf6d26b3c1f7d84d0fa55411650c508b04ff8bfd962ec4069e2b1382666a",
+      "export_count": 0,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_5ef3e33c8cdbf9038dc9c65a347b051ae977df295613c87b95c7467eb0a4839c",
+      "path": "lib/arm64-v8a/libswresample.so",
+      "size": 195488,
+      "sha256": "2a986c137115bbd6468e930e4971194ff9e5710eb1c22052a9f4a7293e0d2d31",
+      "export_count": 0,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_dd6af3286b19e1ec8757f2d09e6823e73709b52c62d6fa55ec169788dd6014c2",
+      "path": "lib/arm64-v8a/libswscale.so",
+      "size": 278592,
+      "sha256": "a05d2ae4a87817ea53d95a26628a11fcc87d08d21f681871475e9dab4017ebde",
+      "export_count": 0,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_77b1c39c0ea111b495029ac42052346504d9b47019a35c051615caf733b48cf0",
+      "path": "lib/arm64-v8a/libtingyun-android-base.so",
+      "size": 971560,
+      "sha256": "cccdb743cf69e92f9e997b58c41a42b9dc17a23e1a795e7ea5534a620765b639",
+      "export_count": 0,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_7eb7e536b4f48cdd6acb5209736db9ac050b3eac966583971de8ad1c655201f7",
+      "path": "lib/arm64-v8a/libumonitor.so",
+      "size": 247352,
+      "sha256": "7cf3fccfd88c49b0ab8d3eadc729eb57d5ad183b0cad68270a2bf078f77ecab0",
+      "jni_on_load": true,
+      "export_count": 1,
+      "table_count": 1,
+      "table_entry_count": 6,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_4764308ee03b285fcb79d8e014096671861c1eed750cdee8fdc4ecf38a8ce0be",
+      "path": "lib/arm64-v8a/libvideo_dec.so",
+      "size": 1210824,
+      "sha256": "cd4c3b4be06cb554a9c8af1052feeb9e353fe186ec6b13b07837b65d12c7a4d3",
+      "export_count": 0,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_5b93936e1f841ee236e24fc380948ce34da104b18db2674c202681f94a27501f",
+      "path": "lib/arm64-v8a/libvideo_enc.so",
+      "size": 1398936,
+      "sha256": "2c56ae1aa9d0145c9ca1b8b997345209ace8a0f68f776968ef38a4942289cf7f",
+      "export_count": 0,
+      "architecture": "arm64",
+      "bits": 64
+    },
+    {
+      "library_id": "jni_library_54893e2da2913ff4ce56819108bdbd6597efd90685fecb88bea6a8b4a5d573cf",
+      "path": "lib/arm64-v8a/libyuv.so",
+      "size": 348336,
+      "sha256": "687cce17ac90c5a08c4f73baf46aea7b967d66383a448876e1d78a6198c1aa55",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_f5e2c10b56027c65f66bcbdba316c5a669e7c23ceaeca1f386fc9aa463ba8f5d",
+      "path": "lib/arm64-v8a/libyuv_android.so",
+      "size": 237776,
+      "sha256": "5d4fd389ce1b80e8b82537b342d80d25527e25af6465394e638ff5f4c7048bd0",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_f34639adf8217012db2bd9e321d912f4b4e1f0394722989c61c57bee1dc4341b",
+      "path": "lib/arm64-v8a/libyuv_shared.so",
+      "size": 303312,
+      "sha256": "7749ff2df6b45ccb0014257290866bc47463347b4c49371e539ce43da6053d18",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    },
+    {
+      "library_id": "jni_library_dcc2100710fcc9f4a4b14700c8cdbfdc16892130a89f879c443b310020a06e42",
+      "path": "lib/arm64-v8a/libzbar.so",
+      "size": 159968,
+      "sha256": "87a9cf5b4f91f63355cf291f74ffff44d336d3216cc097e400fed8e86cfd4443",
+      "status": "parse_failed",
+      "error": "ELF section name table is not a string table"
+    }
+  ]
+}
