@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ev_af52c1a86fcb1d97bb1420271b6981a8bd568413155d1769ed929087eacd947d",
+  "operation": "inspect_android_package",
+  "artifact": {
+    "path": "/root/测试/xuexitong.apk",
+    "sha256": "b1d19bd79d1a98c0e68da9672ec9377409ae3b4f74878f2b033d0cde04dba8d9"
+  },
+  "summary": {
+    "package_name": "com.chaoxing.mobile",
+    "version_name": "7.0.6",
+    "version_code": 10997,
+    "min_sdk": 23,
+    "target_sdk": 31,
+    "permissions_count": 127,
+    "activities_count": 512,
+    "class_count": 336,
+    "resource_count": 19337
+  }
+}
