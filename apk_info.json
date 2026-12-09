@@ -1,0 +1,28 @@
+{
+  "package_name": "com.chaoxing.mobile",
+  "version_name": "7.0.6",
+  "version_code": 10997,
+  "min_sdk": 23,
+  "target_sdk": 31,
+  "apk_sha256": "b1d19bd79d1a98c0e68da9672ec9377409ae3b4f74878f2b033d0cde04dba8d9",
+  "apk_size_bytes": 270724998,
+  "apk_size_mb": 270.7,
+  "analysis_tool": "REA 6.10.1 + JADX 0.7.1",
+  "analysis_date": "2026-12-09",
+  "evidence_ids": [
+    "ev_af52c1a86fcb1d97bb1420271b6981a8bd568413155d1769ed929087eacd947d",
+    "ev_1db362ca89bb9f8e2d45bfe5f355bb18cc0dd5b304a782b286d38d17700a778a"
+  ],
+  "statistics": {
+    "permissions_count": 127,
+    "activities_count": 512,
+    "services_count": 0,
+    "receivers_count": 0,
+    "providers_count": 0,
+    "class_count": 336,
+    "resource_count": 19337,
+    "jni_libraries_count": 138,
+    "jni_libraries_parsed": 41,
+    "jni_libraries_failed": 97
+  }
+}
