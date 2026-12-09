@@ -1,0 +1,60 @@
+{
+  "evidence_id": "ev_1db362ca89bb9f8e2d45bfe5f355bb18cc0dd5b304a782b286d38d17700a778a",
+  "operation": "inspect_android_jni_bindings",
+  "artifact": {
+    "path": "/root/测试/xuexitong.apk",
+    "sha256": "b1d19bd79d1a98c0e68da9672ec9377409ae3b4f74878f2b033d0cde04dba8d9"
+  },
+  "summary": {
+    "total_libraries": 138,
+    "parsed_libraries": 41,
+    "failed_libraries": 97,
+    "abi": "arm64-v8a",
+    "key_libraries": {
+      "audio_video": [
+        "libAudioCodecer.so",
+        "libVideoCodecer.so",
+        "libagora-rtc-sdk.so",
+        "libagora-ffmpeg.so",
+        "libswresample.so",
+        "libswscale.so"
+      ],
+      "baidu_sdk": [
+        "libBaiduMapSDK_base_v7_6_1.so",
+        "libBaiduMapSDK_map_v7_6_1.so",
+        "libBaiduSpeechSDK.so"
+      ],
+      "face_detection": [
+        "libCrwDLiveDetect.so",
+        "libCrwFastFaceDetect.so",
+        "libCrwLiveDetect.so",
+        "libCrwSpoof_dazzl.so",
+        "libFaceDetectJni.so",
+        "libLiveDazzleJni.so",
+        "libLiveRgbMsJni.so"
+      ],
+      "security": [
+        "libsecurity8.so",
+        "libsecuritylib.so",
+        "libxhook.so",
+        "libdexjni.so",
+        "libDexHelper.so",
+        "libxcrash.so",
+        "libxcrash_dumper.so",
+        "libtingyun-android-base.so",
+        "libtingyun-fast-dump.so",
+        "libtingyun-strip-dump.so"
+      ],
+      "utils": [
+        "libyuv.so",
+        "libyuv_android.so",
+        "libyuv_shared.so",
+        "libssl.so",
+        "libspeex.so",
+        "libzbar.so",
+        "libVuforiaEngine.so",
+        "libUnityDriver.so"
+      ]
+    }
+  }
+}
